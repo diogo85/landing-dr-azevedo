@@ -1,0 +1,1113 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Dr. Diogo Azevedo — Cirurgião Vascular e Endovascular em Goiânia
+        </title>
+        <meta
+            name="description"
+            content="Dr. Diogo Azevedo, cirurgião vascular e endovascular em Goiânia. Especialista em varizes, aneurismas, doença arterial e Doppler vascular. Agende sua consulta."
+        />
+        <meta
+            property="og:title"
+            content="Dr. Diogo Azevedo — Cirurgião Vascular e Endovascular"
+        />
+        <meta
+            property="og:description"
+            content="Especialista em cirurgia vascular e endovascular em Goiânia. Equipe RICO. Bueno Medical Center, sala 506."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="assets/logo-circular-claro.png" />
+        <meta property="og:locale" content="pt_BR" />
+        <link rel="icon" type="image/png" href="assets/icone-claro.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --primary: #0e172d;
+                --primary-light: #1a2744;
+                --accent: #641311;
+                --accent-hover: #4e0f0d;
+                --accent-light: #7a1916;
+                --text: #0e172d;
+                --text-light: #5a6275;
+                --bg: #f8f8f7;
+                --white: #ffffff;
+                --cream: #e6e5e1;
+                --shadow-sm: 0 2px 8px rgba(14, 23, 45, 0.06);
+                --shadow-md: 0 4px 16px rgba(14, 23, 45, 0.1);
+                --shadow-lg: 0 8px 32px rgba(14, 23, 45, 0.12);
+                --radius: 8px;
+                --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                font-family:
+                    "Montserrat",
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    sans-serif;
+                line-height: 1.7;
+                color: var(--text);
+                background: var(--bg);
+                -webkit-font-smoothing: antialiased;
+            }
+
+            /* ---- NAV ---- */
+            nav {
+                position: fixed;
+                top: 0;
+                width: 100%;
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                z-index: 100;
+                box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+            }
+            .nav-inner {
+                max-width: 1100px;
+                margin: 0 auto;
+                padding: 0.8rem 1.5rem;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .nav-brand {
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+            }
+            .nav-logo {
+                height: 32px;
+                width: auto;
+            }
+            .nav-links {
+                display: flex;
+                gap: 1.5rem;
+                list-style: none;
+            }
+            .nav-links a {
+                text-decoration: none;
+                color: var(--text-light);
+                font-size: 0.9rem;
+                font-weight: 500;
+                transition: color var(--transition);
+            }
+            .nav-links a:hover {
+                color: var(--primary);
+            }
+
+            /* ---- HERO ---- */
+            .hero {
+                margin-top: 60px;
+                background: var(--primary);
+                color: white;
+                padding: 5rem 1.5rem 4rem;
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+            }
+            .hero::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: url("assets/pattern-branco.png") no-repeat center
+                    center;
+                background-size: cover;
+                opacity: 0.08;
+                pointer-events: none;
+            }
+            .hero-inner {
+                max-width: 800px;
+                margin: 0 auto;
+                position: relative;
+                z-index: 1;
+            }
+            .hero-photo {
+                width: 160px;
+                height: 160px;
+                border-radius: 50%;
+                border: 3px solid var(--accent);
+                object-fit: cover;
+                margin-bottom: 1.5rem;
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            }
+            .hero h1 {
+                font-family: "Montserrat", sans-serif;
+                font-size: 2.5rem;
+                margin-bottom: 0.5rem;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                font-weight: 300;
+            }
+            .hero-subtitle {
+                font-size: 1rem;
+                opacity: 0.85;
+                margin-bottom: 0.3rem;
+                letter-spacing: 3px;
+                text-transform: uppercase;
+                font-weight: 300;
+            }
+            .hero-credentials {
+                font-size: 0.8rem;
+                opacity: 0.55;
+                margin-bottom: 2rem;
+                letter-spacing: 1px;
+            }
+            .hero-buttons {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                padding: 0.9rem 1.8rem;
+                border-radius: 50px;
+                font-weight: 600;
+                font-size: 1rem;
+                text-decoration: none;
+                transition: all var(--transition);
+                cursor: pointer;
+                border: none;
+            }
+            .btn-whatsapp {
+                background: var(--accent);
+                color: white;
+                box-shadow: 0 4px 12px rgba(100, 19, 17, 0.3);
+            }
+            .btn-whatsapp:hover {
+                background: var(--accent-hover);
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(100, 19, 17, 0.4);
+            }
+            .btn-outline {
+                background: transparent;
+                color: white;
+                border: 2px solid rgba(255, 255, 255, 0.5);
+            }
+            .btn-outline:hover {
+                background: rgba(255, 255, 255, 0.1);
+                border-color: white;
+            }
+
+            /* ---- SECTIONS ---- */
+            .section {
+                padding: 5rem 1.5rem;
+            }
+            .section-alt {
+                background: var(--white);
+            }
+            .section-inner {
+                max-width: 1100px;
+                margin: 0 auto;
+            }
+            .section-header {
+                text-align: center;
+                margin-bottom: 3rem;
+            }
+            .section-header h2 {
+                font-family: "Montserrat", sans-serif;
+                font-size: 1.8rem;
+                color: var(--primary);
+                margin-bottom: 0.8rem;
+                font-weight: 600;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+            }
+            .section-header h2::after {
+                content: "";
+                display: block;
+                width: 40px;
+                height: 2px;
+                background: var(--accent);
+                margin: 0.6rem auto 0;
+            }
+            .section-header p {
+                color: var(--text-light);
+                font-size: 1.05rem;
+            }
+
+            /* ---- ABOUT ---- */
+            .about-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .about-text p {
+                margin-bottom: 1rem;
+                color: var(--text);
+            }
+            .about-highlights {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 1rem;
+            }
+            .highlight-item {
+                background: var(--white);
+                padding: 1.2rem;
+                border-radius: var(--radius);
+                box-shadow: var(--shadow-sm);
+                text-align: center;
+                transition: all var(--transition);
+            }
+            .section-alt .highlight-item {
+                background: var(--bg);
+            }
+            .highlight-item:hover {
+                transform: translateY(-4px);
+                box-shadow: var(--shadow-md);
+            }
+            .highlight-icon {
+                font-size: 2rem;
+                margin-bottom: 0.5rem;
+                display: block;
+            }
+            .highlight-item strong {
+                display: block;
+                font-size: 0.95rem;
+                color: var(--primary);
+            }
+            .highlight-item span {
+                font-size: 0.85rem;
+                color: var(--text-light);
+            }
+
+            /* ---- SERVICES ---- */
+            .services-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                gap: 1.5rem;
+            }
+            .service-card {
+                background: var(--bg);
+                padding: 2rem;
+                border-radius: var(--radius);
+                transition: all var(--transition);
+                border: 1px solid transparent;
+                text-align: center;
+            }
+            .service-card:hover {
+                transform: translateY(-4px);
+                box-shadow: var(--shadow-md);
+                border-color: var(--accent);
+            }
+            .service-icon {
+                width: 48px;
+                height: 48px;
+                background: var(--primary);
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 1rem auto;
+            }
+            .service-icon svg {
+                width: 24px;
+                height: 24px;
+                fill: none;
+                stroke: white;
+                stroke-width: 2;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+            }
+            .service-card h3 {
+                font-size: 1.15rem;
+                color: var(--primary);
+                margin-bottom: 0.5rem;
+            }
+            .service-card p {
+                font-size: 0.95rem;
+                color: var(--text-light);
+            }
+
+            /* ---- LOCATIONS ---- */
+            .location-featured {
+                display: flex;
+                justify-content: center;
+                margin-bottom: 1.5rem;
+            }
+            .location-featured .location-card {
+                max-width: 500px;
+                width: 100%;
+            }
+            .locations-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+            .location-desc {
+                font-size: 0.85rem;
+                color: var(--text-light);
+                font-style: italic;
+                margin-top: 0.4rem;
+            }
+            @media (max-width: 768px) {
+                .locations-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+            .location-card {
+                background: var(--white);
+                padding: 1.8rem;
+                border-radius: var(--radius);
+                box-shadow: var(--shadow-sm);
+                transition: all var(--transition);
+                position: relative;
+                overflow: hidden;
+            }
+            .location-card::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 3px;
+                height: 100%;
+                background: var(--primary);
+            }
+            .location-card:hover {
+                transform: translateY(-4px);
+                box-shadow: var(--shadow-md);
+            }
+            .location-card.principal {
+                border: 2px solid var(--accent);
+            }
+            .location-card.principal::before {
+                width: 3px;
+                background: var(--accent);
+            }
+            .location-badge {
+                display: inline-block;
+                background: var(--primary);
+                color: white;
+                font-size: 0.75rem;
+                font-weight: 600;
+                padding: 0.2rem 0.6rem;
+                border-radius: 50px;
+                margin-bottom: 0.8rem;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            .location-card h3 {
+                font-size: 1.1rem;
+                color: var(--primary);
+                margin-bottom: 0.5rem;
+            }
+            .location-card p {
+                font-size: 0.9rem;
+                color: var(--text-light);
+                margin-bottom: 0.3rem;
+            }
+            .location-link {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.3rem;
+                color: var(--accent);
+                text-decoration: none;
+                font-size: 0.9rem;
+                font-weight: 500;
+                margin-top: 0.8rem;
+                transition: color var(--transition);
+            }
+            .location-link:hover {
+                color: var(--primary);
+            }
+
+            /* ---- INSURANCE ---- */
+            .insurance-list {
+                display: flex;
+                justify-content: center;
+                gap: 2rem;
+                flex-wrap: wrap;
+            }
+            .insurance-item {
+                background: var(--bg);
+                padding: 2rem 2.5rem;
+                border-radius: var(--radius);
+                text-align: center;
+                transition: all var(--transition);
+                min-width: 200px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 0.8rem;
+            }
+            .insurance-item:hover {
+                transform: translateY(-4px);
+                box-shadow: var(--shadow-md);
+            }
+            .insurance-icon {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 48px;
+            }
+            .insurance-icon svg {
+                height: 48px;
+                width: auto;
+            }
+            .insurance-item h3 {
+                color: var(--primary);
+                font-size: 1.1rem;
+                margin-bottom: 0;
+            }
+            .insurance-item p {
+                font-size: 0.85rem;
+                color: var(--text-light);
+            }
+
+            /* ---- CONTACT ---- */
+            .contact-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .contact-info-cards {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 1rem;
+            }
+            .contact-card {
+                background: var(--white);
+                padding: 1.5rem;
+                border-radius: var(--radius);
+                box-shadow: var(--shadow-sm);
+                text-align: center;
+                transition: all var(--transition);
+            }
+            .contact-card:hover {
+                transform: translateY(-4px);
+                box-shadow: var(--shadow-md);
+            }
+            .contact-card-icon {
+                font-size: 1.8rem;
+                margin-bottom: 0.5rem;
+            }
+            .contact-card h3 {
+                font-size: 0.95rem;
+                color: var(--primary);
+                margin-bottom: 0.3rem;
+            }
+            .contact-card p,
+            .contact-card a {
+                font-size: 0.9rem;
+                color: var(--text-light);
+            }
+            .contact-card a {
+                text-decoration: none;
+                color: var(--accent);
+                font-weight: 500;
+            }
+            .contact-card a:hover {
+                color: var(--accent-hover);
+            }
+
+            .map-container {
+                border-radius: var(--radius);
+                overflow: hidden;
+                box-shadow: var(--shadow-sm);
+                margin-top: 2rem;
+            }
+            .map-container iframe {
+                width: 100%;
+                height: 300px;
+                border: none;
+            }
+
+            /* ---- FOOTER ---- */
+            footer {
+                background: var(--primary);
+                color: white;
+                padding: 2.5rem 1.5rem;
+                text-align: center;
+            }
+            .footer-inner {
+                max-width: 1100px;
+                margin: 0 auto;
+            }
+            .footer-logo {
+                height: 40px;
+                width: auto;
+                margin-bottom: 1.2rem;
+                opacity: 0.9;
+            }
+            .footer-social {
+                display: flex;
+                justify-content: center;
+                gap: 1.2rem;
+                margin-bottom: 1rem;
+            }
+            .footer-social a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                background: rgba(255, 255, 255, 0.15);
+                border-radius: 50%;
+                transition: all var(--transition);
+            }
+            .footer-social a:hover {
+                background: rgba(255, 255, 255, 0.3);
+                transform: translateY(-2px);
+            }
+            .footer-social a svg {
+                width: 20px;
+                height: 20px;
+                fill: white;
+            }
+            footer p {
+                font-size: 0.85rem;
+                opacity: 0.8;
+            }
+            footer .credentials {
+                font-size: 0.8rem;
+                opacity: 0.6;
+                margin-top: 0.5rem;
+            }
+
+            /* ---- WHATSAPP FAB ---- */
+            .whatsapp-fab {
+                position: fixed;
+                bottom: 24px;
+                right: 24px;
+                z-index: 99;
+                width: 60px;
+                height: 60px;
+                background: #25d366;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+                transition: all var(--transition);
+                text-decoration: none;
+            }
+            .whatsapp-fab:hover {
+                transform: scale(1.1);
+                box-shadow: 0 6px 24px rgba(37, 211, 102, 0.5);
+            }
+            .whatsapp-fab svg {
+                width: 32px;
+                height: 32px;
+                fill: white;
+            }
+
+            /* ---- RESPONSIVE ---- */
+            @media (max-width: 768px) {
+                .nav-links {
+                    display: none;
+                }
+                .hero h1 {
+                    font-size: 1.6rem;
+                    letter-spacing: 1px;
+                }
+                .hero {
+                    padding: 4rem 1.5rem 3rem;
+                }
+                .section {
+                    padding: 3.5rem 1.5rem;
+                }
+                .hero-buttons {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                .btn {
+                    width: 100%;
+                    max-width: 300px;
+                    justify-content: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- NAV -->
+        <nav>
+            <div class="nav-inner">
+                <a href="#" class="nav-brand">
+                    <img
+                        src="assets/sublogo-claro.png"
+                        alt="Dr. Diogo Azevedo"
+                        class="nav-logo"
+                    />
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Servi&ccedil;os</a></li>
+                    <li><a href="#locais">Onde Atendo</a></li>
+                    <li><a href="#convenios">Conv&ecirc;nios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-inner">
+                <img
+                    src="assets/perfil.png"
+                    alt="Dr. Diogo Azevedo"
+                    class="hero-photo"
+                />
+                <h1>Dr. Diogo Azevedo</h1>
+                <p class="hero-subtitle">Cirurgião Vascular e Endovascular</p>
+                <p class="hero-credentials">
+                    CRM-GO 15.104 &middot; RQE 18.335
+                </p>
+                <div class="hero-buttons">
+                    <a
+                        href="https://wa.me/5562981643000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Diogo."
+                        class="btn btn-whatsapp"
+                        target="_blank"
+                    >
+                        <svg
+                            viewBox="0 0 24 24"
+                            width="20"
+                            height="20"
+                            fill="white"
+                        >
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                            />
+                            <path
+                                d="M12 0C5.373 0 0 5.373 0 12c0 2.11.546 4.093 1.504 5.818L0 24l6.335-1.66A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.82a9.78 9.78 0 01-4.985-1.367l-.358-.212-3.71.973.99-3.617-.234-.372A9.78 9.78 0 012.18 12c0-5.422 4.398-9.82 9.82-9.82 5.422 0 9.82 4.398 9.82 9.82 0 5.422-4.398 9.82-9.82 9.82z"
+                            />
+                        </svg>
+                        Agendar Consulta
+                    </a>
+                    <a href="#servicos" class="btn btn-outline"
+                        >Conheça os serviços</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="section">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2>Sobre o Dr. Diogo</h2>
+                    <p>
+                        Forma&ccedil;&atilde;o s&oacute;lida e experi&ecirc;ncia
+                        em centros de refer&ecirc;ncia
+                    </p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Formado em Medicina pela
+                            <strong>Universidade Federal de Goiás (UFG)</strong
+                            >, com residência em Cirurgia Geral no
+                            <strong
+                                >Hospital de Urgências de Goiás (HUGO)</strong
+                            >
+                            e Cirurgia Vascular na
+                            <strong
+                                >Santa Casa de Misericórdia de Goiânia</strong
+                            >.
+                        </p>
+                        <p>
+                            Integra a <strong>Equipe RICO</strong> (Radiologia
+                            Intervencionista do Centro-Oeste), referência em
+                            cirurgia endovascular e radiologia intervencionista
+                            em Goiás. Atua em parceria com os Drs. Luiz Otávio
+                            Corrêa, Leandro Teixeira Rocha e Pedro Henrique
+                            Teles de Oliveira.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎓</span>
+                            <strong>UFG</strong>
+                            <span>Medicina</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🏥</span>
+                            <strong>HUGO + SCMG</strong>
+                            <span>Residência</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">⚕️</span>
+                            <strong>Equipe RICO</strong>
+                            <span>Endovascular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2>Serviços</h2>
+                    <p>
+                        Atendimento completo em cirurgia vascular e endovascular
+                    </p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                        </div>
+                        <h3>Cirurgia Vascular</h3>
+                        <p>
+                            Tratamento cirúrgico de aneurismas, obstruções
+                            arteriais, doença carotídea e outras condições
+                            vasculares.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Angiologia</h3>
+                        <p>
+                            Diagnóstico e tratamento clínico de doenças do
+                            sistema circulatório, insuficiência venosa e
+                            arterial.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <h3>Tratamento de Varizes</h3>
+                        <p>
+                            Procedimentos minimamente invasivos: escleroterapia,
+                            laser endovenoso e microcirurgia de varizes.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <rect
+                                    x="2"
+                                    y="3"
+                                    width="20"
+                                    height="14"
+                                    rx="2"
+                                    ry="2"
+                                />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg>
+                        </div>
+                        <h3>Doppler Vascular</h3>
+                        <p>
+                            Ultrassonografia Doppler para avaliação do fluxo
+                            sanguíneo arterial e venoso dos membros e carótidas.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3>Cirurgia Endovascular</h3>
+                        <p>
+                            Procedimentos minimamente invasivos guiados por
+                            imagem: angioplastias, stents, embolizações e EVAR.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"
+                                />
+                                <rect
+                                    x="8"
+                                    y="2"
+                                    width="8"
+                                    height="4"
+                                    rx="1"
+                                    ry="1"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Acesso Vascular</h3>
+                        <p>
+                            Confecção de fístulas arteriovenosas e implante de
+                            cateteres para hemodiálise.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCAIS -->
+        <section id="locais" class="section">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2>Onde Atendo</h2>
+                    <p>Presente nos principais hospitais de Goiânia</p>
+                </div>
+                <div class="location-featured">
+                    <div class="location-card principal">
+                        <span class="location-badge"
+                            >Consultório Principal</span
+                        >
+                        <h3>Bueno Medical Center</h3>
+                        <p>Rua T-29, 358 — Sala 506</p>
+                        <p>Setor Bueno, Goiânia-GO, 74210-050</p>
+                        <a
+                            href="https://maps.google.com/?q=Bueno+Medical+Center+Goiania"
+                            target="_blank"
+                            class="location-link"
+                        >
+                            Ver no Google Maps →
+                        </a>
+                    </div>
+                </div>
+                <div class="locations-grid">
+                    <div class="location-card">
+                        <h3>HCOR — Hospital do Coração</h3>
+                        <p>Rua 6, 243 — Setor Oeste</p>
+                        <p>Goiânia-GO, 74115-070</p>
+                        <p class="location-desc">
+                            Cirurgias vasculares e endovasculares com a Equipe
+                            RICO.
+                        </p>
+                    </div>
+                    <div class="location-card">
+                        <h3>Hospital Albert Einstein</h3>
+                        <p>Av. Portugal, 1148 — Setor Marista</p>
+                        <p>Goiânia-GO, 74150-030</p>
+                        <p class="location-desc">
+                            Procedimentos com equipe multidisciplinar.
+                        </p>
+                    </div>
+                    <div class="location-card">
+                        <h3>Medcore / IRG</h3>
+                        <p>Av. T-1, 759 — Setor Bueno</p>
+                        <p>Goiânia-GO, 74210-098</p>
+                        <p class="location-desc">
+                            Hemodinâmica e cirurgias no Instituto do Rim de
+                            Goiânia.
+                        </p>
+                    </div>
+                    <div class="location-card">
+                        <h3>Santa Casa de Misericórdia</h3>
+                        <p>Rua Campinas, 1135 — Vila Americano do Brasil</p>
+                        <p>Goiânia-GO, 74530-240</p>
+                        <p class="location-desc">
+                            Ambulatório vascular e hemodinâmica com residentes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONVÊNIOS -->
+        <section id="convenios" class="section section-alt">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2>Convênios</h2>
+                    <p>Atendimento por convênio e particular</p>
+                </div>
+                <div class="insurance-list">
+                    <div class="insurance-item">
+                        <div class="insurance-icon">
+                            <svg
+                                viewBox="0 0 200 80"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <rect
+                                    width="200"
+                                    height="80"
+                                    rx="8"
+                                    fill="#00995d"
+                                />
+                                <text
+                                    x="100"
+                                    y="36"
+                                    text-anchor="middle"
+                                    font-family="Arial, sans-serif"
+                                    font-weight="bold"
+                                    font-size="28"
+                                    fill="white"
+                                >
+                                    Unimed
+                                </text>
+                                <text
+                                    x="100"
+                                    y="58"
+                                    text-anchor="middle"
+                                    font-family="Arial, sans-serif"
+                                    font-size="14"
+                                    fill="white"
+                                >
+                                    Goiânia
+                                </text>
+                            </svg>
+                        </div>
+                        <h3>Unimed Goiânia</h3>
+                    </div>
+                    <div class="insurance-item">
+                        <div class="insurance-icon">
+                            <svg
+                                viewBox="0 0 48 48"
+                                fill="none"
+                                stroke="#0e172d"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <rect
+                                    x="4"
+                                    y="8"
+                                    width="40"
+                                    height="32"
+                                    rx="4"
+                                />
+                                <line x1="4" y1="18" x2="44" y2="18" />
+                                <rect
+                                    x="8"
+                                    y="28"
+                                    width="12"
+                                    height="4"
+                                    rx="1"
+                                    fill="#0e172d"
+                                    stroke="none"
+                                />
+                            </svg>
+                        </div>
+                        <h3>Particular</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="section">
+            <div class="section-inner">
+                <div class="section-header">
+                    <h2>Contato</h2>
+                    <p>Agende sua consulta ou tire suas dúvidas</p>
+                </div>
+                <div class="contact-info-cards">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📱</div>
+                        <h3>WhatsApp</h3>
+                        <a
+                            href="https://wa.me/5562981643000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Diogo."
+                            target="_blank"
+                            >(62) 98164-3000</a
+                        >
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📍</div>
+                        <h3>Endereço</h3>
+                        <p>
+                            Rua T-29, 358, Sala 506<br />Setor Bueno, Goiânia-GO
+                        </p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">✉️</div>
+                        <h3>E-mail</h3>
+                        <a href="mailto:contato@dafx.com.br"
+                            >contato@dafx.com.br</a
+                        >
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📸</div>
+                        <h3>Instagram</h3>
+                        <a
+                            href="https://instagram.com/drdiogoazevedo"
+                            target="_blank"
+                            >@drdiogoazevedo</a
+                        >
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps?q=Bueno+Medical+Center,+Rua+T-29,+358,+Setor+Bueno,+Goiânia,+GO&output=embed"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-inner">
+                <img
+                    src="assets/logotipo-branco.png"
+                    alt="Dr. Diogo Azevedo"
+                    class="footer-logo"
+                />
+                <div class="footer-social">
+                    <a
+                        href="https://instagram.com/drdiogoazevedo"
+                        target="_blank"
+                        aria-label="Instagram"
+                    >
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                            />
+                        </svg>
+                    </a>
+                </div>
+                <p>
+                    &copy; 2026 Dr. Diogo Azevedo — Cirurgião Vascular e
+                    Endovascular
+                </p>
+                <p class="credentials">CRM-GO 15.104 &middot; RQE 18.335</p>
+            </div>
+        </footer>
+
+        <!-- WHATSAPP FAB -->
+        <a
+            href="https://wa.me/5562981643000?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Diogo."
+            class="whatsapp-fab"
+            target="_blank"
+            aria-label="WhatsApp"
+        >
+            <svg viewBox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                />
+                <path
+                    d="M12 0C5.373 0 0 5.373 0 12c0 2.11.546 4.093 1.504 5.818L0 24l6.335-1.66A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.82a9.78 9.78 0 01-4.985-1.367l-.358-.212-3.71.973.99-3.617-.234-.372A9.78 9.78 0 012.18 12c0-5.422 4.398-9.82 9.82-9.82 5.422 0 9.82 4.398 9.82 9.82 0 5.422-4.398 9.82-9.82 9.82z"
+                />
+            </svg>
+        </a>
+    </body>
+</html>
